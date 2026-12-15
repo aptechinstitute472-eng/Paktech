@@ -1,0 +1,6 @@
+{
+  "name": "Elect.PK — Certified Electronics Marketplace",
+  "description": "Elect.PK is Pakistan's certified marketplace for used and new Mobile Phones, Laptops, Tablets, Computers, and Smartwatches. Author: Aryan Jan Baloch (balocharyanjan@gmail.com).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
